@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{50895957-0e38-491a-8148-4328f9c2efd3}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="ya_id" select="1" icon="1" preview="1">
+        <row name="result" id="ya_applicationrequestitemid">
+          <cell name="ya_order" width="77" />
+          <cell name="ya_itemname" width="300" />
+          <cell name="ya_itemvalue" width="300" />
+          <cell name="ya_applicationrequest" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="ya_applicationrequestitem">
+          <attribute name="ya_applicationrequestitemid" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="ya_order" />
+          <attribute name="ya_itemvalue" />
+          <order attribute="ya_order" descending="false" />
+          <attribute name="ya_itemname" />
+          <attribute name="ya_applicationrequest" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="アクティブな申請書項目" languagecode="1041" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{b51e38ad-2637-4977-9089-b3461b397b79}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{2e9c0541-574c-4789-942f-25f7733f037a}" IsUserDefined="1">
+          <labels>
+            <label description="全般" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{810e59cb-5548-4db7-8952-f37618a973cb}">
+                  <labels>
+                    <label description="全般" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{d6fb701b-259d-4f32-808a-c7b75660deb2}">
+                        <labels>
+                          <label description="ID" languagecode="1041" />
+                        </labels>
+                        <control id="ya_id" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="ya_id" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e4443d3c-66d4-4c4c-93b3-5d8b5d298970}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="申請種別" languagecode="1041" />
+                        </labels>
+                        <control id="ya_applicationtype" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ya_applicationtype" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c849a2f3-794d-5cf0-b10c-76613e9a5a9b}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="申請の状況" languagecode="1041" />
+                        </labels>
+                        <control id="ya_requeststatus" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="ya_requeststatus" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{af127b48-13e0-568f-a316-6341ffdfddb9}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="状況の説明" languagecode="1041" />
+                        </labels>
+                        <control id="ya_statusnote" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="ya_statusnote" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{49ed0a6e-7ea9-49bb-92f8-39b3a21ff309}" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="所有者" languagecode="1041" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell locklevel="0" id="{330f54f3-7ff4-4fd2-9119-f7133bfb58ad}" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="申請書項目" languagecode="1041" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="cc_1671846344338" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" uniqueid="{09ba3ef8-c903-4ef7-9ba6-50e57a0053d6}">
+                          <parameters>
+                            <TargetEntityType>ya_applicationrequestitem</TargetEntityType>
+                            <ViewId>{50895957-0E38-491A-8148-4328F9C2EFD3}</ViewId>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <IsUserView>false</IsUserView>
+                            <ViewIds>{50895957-0E38-491A-8148-4328F9C2EFD3}</ViewIds>
+                            <ChartGridMode>Grid</ChartGridMode>
+                            <RelationshipName>ya_ApplicationRequestItem_ya_ApplicationR</RelationshipName>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{ae6faa4d-f9e0-4cc6-acb9-ba3ce6afdfcc}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="申請者" languagecode="1041" />
+                        </labels>
+                        <control id="createdby" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="createdby" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{91d551f5-ce38-4664-8943-67c20922bda1}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="申請日" languagecode="1041" />
+                        </labels>
+                        <control id="createdon" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="createdon" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_3" id="6a2cf7d4-4b05-4c0a-b150-4a0685a42104" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="承認" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell locklevel="0" id="{2dd95e76-a74b-4446-bf7d-85fddabfe7c2}" rowspan="4" colspan="1" auto="false">
+                        <labels>
+                          <label description="承認者" languagecode="1041" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="Subgrid_new_3" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                          <parameters>
+                            <RecordsPerPage>4</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableChartPicker>true</EnableChartPicker>
+                            <ChartGridMode>All</ChartGridMode>
+                            <TargetEntityType>ya_applicationapproval</TargetEntityType>
+                            <ViewId>{F5E0BF05-9086-ED11-81AD-002248627AEF}</ViewId>
+                            <ViewIds>{81653840-731F-4A49-A434-3BC0DE629CBC},{F5E0BF05-9086-ED11-81AD-002248627AEF}</ViewIds>
+                            <RelationshipName>ya_ApplicationApproval_ya_ApplicationRequ</RelationshipName>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                    <row>
+                      <cell id="{3347edac-8250-4aa3-adfc-44a497a471d9}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="申請開始" languagecode="1041" />
+                        </labels>
+                        <control id="ya_applicationrequested" classid="{67FAC785-CD58-4F9F-ABB3-4B7DDC6ED5ED}" datafieldname="ya_applicationrequested" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_4" id="28481f11-7480-47da-a5d0-35197c614d9e" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115" visible="false">
+                  <labels>
+                    <label description="承認old" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell locklevel="0" id="{fb71e162-19c1-4e63-a1bb-ed3bb780a5f1}" rowspan="4" colspan="1" auto="false" showlabel="false">
+                        <labels>
+                          <label description="New SG control 1671679765815" languagecode="1041" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="Subgrid_new_2" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                          <parameters>
+                            <RecordsPerPage>4</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableChartPicker>true</EnableChartPicker>
+                            <ChartGridMode>All</ChartGridMode>
+                            <TargetEntityType>ya_applicationapproval</TargetEntityType>
+                            <ViewId>{81653840-731F-4A49-A434-3BC0DE629CBC}</ViewId>
+                            <ViewIds>{81653840-731F-4A49-A434-3BC0DE629CBC}</ViewIds>
+                            <RelationshipName>ya_ApplicationApproval_ya_ApplicationRequ</RelationshipName>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{98c1e97b-9ee5-465e-a83c-32890e3bbe43}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{d0288c8b-b990-46f5-9161-ddd42b18d03d}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{84377dcb-3403-44ad-9cf1-f7cac68bc997}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{11d19159-fe0b-4466-8709-e471a142c39e}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{63d7ae24-cc0a-4e62-817c-3663d7e23402}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{434f46c9-f67d-44e3-8638-bdf984d478cc}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{b2719923-ec2f-4e8c-8c38-fbcec233d882}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+            <cell id="{7d2ae32e-32bc-4687-9f4f-e9d21bd268a5}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1041" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+      <controlDescriptions>
+        <controlDescription forControl="{09ba3ef8-c903-4ef7-9ba6-50e57a0053d6}">
+          <customControl id="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+            <parameters />
+          </customControl>
+          <customControl formFactor="1" name="MscrmControls.Grid.GridControl">
+            <parameters>
+              <data-set name="Grid">
+                <TargetEntityType>ya_applicationrequestitem</TargetEntityType>
+                <ViewId>{50895957-0e38-491a-8148-4328f9c2efd3}</ViewId>
+                <IsUserView>false</IsUserView>
+                <EnableViewPicker>false</EnableViewPicker>
+                <RelationshipName>ya_ApplicationRequestItem_ya_ApplicationR</RelationshipName>
+                <FilteredViewIds>{50895957-0E38-491A-8148-4328F9C2EFD3}</FilteredViewIds>
+              </data-set>
+              <data-set name="SubGrid">
+                <TargetEntityType>ya_applicationrequestitem</TargetEntityType>
+                <ViewId>{50895957-0e38-491a-8148-4328f9c2efd3}</ViewId>
+                <IsUserView>false</IsUserView>
+                <SubGridParentId>ya_applicationrequest</SubGridParentId>
+              </data-set>
+              <EnableGroupBy type="Enum" static="true">no</EnableGroupBy>
+              <EnableEditing type="Enum" static="true">yes</EnableEditing>
+              <ReflowBehavior type="Enum" static="true">GridOnly</ReflowBehavior>
+              <ListLayoutDirection type="Enum" static="true">Vertical</ListLayoutDirection>
+              <EnableSubGridAutoCollapse type="Enum" static="true">false</EnableSubGridAutoCollapse>
+              <EnableFiltering type="Enum" static="true">no</EnableFiltering>
+              <HideNestedGridColumnHeader type="Enum" static="true">yes</HideNestedGridColumnHeader>
+              <EnableJumpBar type="Enum" static="true">no</EnableJumpBar>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="MscrmControls.Grid.GridControl">
+            <parameters>
+              <data-set name="Grid">
+                <TargetEntityType>ya_applicationrequestitem</TargetEntityType>
+                <ViewId>{50895957-0e38-491a-8148-4328f9c2efd3}</ViewId>
+                <IsUserView>false</IsUserView>
+                <EnableViewPicker>false</EnableViewPicker>
+                <RelationshipName>ya_ApplicationRequestItem_ya_ApplicationR</RelationshipName>
+                <FilteredViewIds>{50895957-0E38-491A-8148-4328F9C2EFD3}</FilteredViewIds>
+              </data-set>
+              <data-set name="SubGrid">
+                <TargetEntityType>ya_applicationrequestitem</TargetEntityType>
+                <ViewId>{50895957-0e38-491a-8148-4328f9c2efd3}</ViewId>
+                <IsUserView>false</IsUserView>
+                <SubGridParentId>ya_applicationrequest</SubGridParentId>
+              </data-set>
+              <EnableGroupBy type="Enum" static="true">no</EnableGroupBy>
+              <EnableEditing type="Enum" static="true">yes</EnableEditing>
+              <ReflowBehavior type="Enum" static="true">GridOnly</ReflowBehavior>
+              <ListLayoutDirection type="Enum" static="true">Vertical</ListLayoutDirection>
+              <EnableSubGridAutoCollapse type="Enum" static="true">false</EnableSubGridAutoCollapse>
+              <EnableFiltering type="Enum" static="true">no</EnableFiltering>
+              <HideNestedGridColumnHeader type="Enum" static="true">yes</HideNestedGridColumnHeader>
+              <EnableJumpBar type="Enum" static="true">no</EnableJumpBar>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="MscrmControls.Grid.GridControl">
+            <parameters>
+              <data-set name="Grid">
+                <TargetEntityType>ya_applicationrequestitem</TargetEntityType>
+                <ViewId>{50895957-0e38-491a-8148-4328f9c2efd3}</ViewId>
+                <IsUserView>false</IsUserView>
+                <EnableViewPicker>false</EnableViewPicker>
+                <RelationshipName>ya_ApplicationRequestItem_ya_ApplicationR</RelationshipName>
+                <FilteredViewIds>{50895957-0E38-491A-8148-4328F9C2EFD3}</FilteredViewIds>
+              </data-set>
+              <data-set name="SubGrid">
+                <TargetEntityType>ya_applicationrequestitem</TargetEntityType>
+                <ViewId>{50895957-0e38-491a-8148-4328f9c2efd3}</ViewId>
+                <IsUserView>false</IsUserView>
+                <SubGridParentId>ya_applicationrequest</SubGridParentId>
+              </data-set>
+              <EnableGroupBy type="Enum" static="true">no</EnableGroupBy>
+              <EnableEditing type="Enum" static="true">yes</EnableEditing>
+              <ReflowBehavior type="Enum" static="true">GridOnly</ReflowBehavior>
+              <ListLayoutDirection type="Enum" static="true">Vertical</ListLayoutDirection>
+              <EnableSubGridAutoCollapse type="Enum" static="true">false</EnableSubGridAutoCollapse>
+              <EnableFiltering type="Enum" static="true">no</EnableFiltering>
+              <HideNestedGridColumnHeader type="Enum" static="true">yes</HideNestedGridColumnHeader>
+              <EnableJumpBar type="Enum" static="true">no</EnableJumpBar>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>
