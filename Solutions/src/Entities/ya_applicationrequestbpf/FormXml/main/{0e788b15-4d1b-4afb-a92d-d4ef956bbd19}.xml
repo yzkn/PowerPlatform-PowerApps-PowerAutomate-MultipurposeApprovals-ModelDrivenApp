@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{0e788b15-4d1b-4afb-a92d-d4ef956bbd19}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{fbe99e9a-e4d4-4f35-b908-c71d53d8a9ce}" name="StageStep3" locklevel="0" expanded="true" visible="false" labelid="{15602d50-f7ab-4687-bccb-e8d0821817e4}">
+          <labels>
+            <label description="申請種別を選択し、保存してください" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{0ec90628-ec45-7683-3928-270955e3af4e}" name="StageStep3_section1" labelid="{2252e057-5a84-4068-b483-ca8bb634fd39}">
+                  <labels>
+                    <label description="申請種別を選択し、保存してください" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{7f602b9b-e168-40dd-8ae7-15246875aeae}" showlabel="true" visible="true" labelid="{b328cebf-f630-44a5-a9cd-5565046373e7}">
+                        <labels>
+                          <label description="申請種別" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_applicationrequest_ya_applicationrequestbpf:ya_applicationtype" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="ya_applicationtype" disabled="false" relationship="bpf_ya_applicationrequest_ya_applicationrequestbpf" isrequired="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a7049aea-ca83-48fc-964c-cc8e0364aeb4}" showlabel="true" visible="true" labelid="{ddcdc45a-30eb-4129-b75f-a79d6e5fc6ca}">
+                        <labels>
+                          <label description="申請者" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_applicationrequest_ya_applicationrequestbpf:createdby" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="createdby" disabled="false" relationship="bpf_ya_applicationrequest_ya_applicationrequestbpf" isrequired="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{6922a833-41e2-4f81-927f-d22e2b279131}" name="StageStep9" locklevel="0" expanded="true" visible="false" labelid="{f2e7f223-2c66-44c8-a6d3-f9d754b2fe3a}">
+          <labels>
+            <label description="申請書項目入力後、申請開始をONにしてください" languagecode="1041" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{7895560e-af7e-5b94-c449-7f9342664395}" name="StageStep9_section1" labelid="{057cc2df-645c-4e18-be37-5e951058f1c2}">
+                  <labels>
+                    <label description="申請書項目入力後、申請開始をONにしてください" languagecode="1041" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{a3cac8d8-ebe1-4667-9acc-f9a2beddef93}" showlabel="true" visible="true" labelid="{09c43b35-2481-420d-869d-e51ffc521574}">
+                        <labels>
+                          <label description="申請開始" languagecode="1041" />
+                        </labels>
+                        <control id="bpf_ya_applicationrequest_ya_applicationrequestbpf:ya_applicationrequested" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="ya_applicationrequested" relationship="bpf_ya_applicationrequest_ya_applicationrequestbpf" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="情報" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="このエンティティ用のフォームです。" languagecode="1041" />
+    </Descriptions>
+  </systemform>
+</forms>

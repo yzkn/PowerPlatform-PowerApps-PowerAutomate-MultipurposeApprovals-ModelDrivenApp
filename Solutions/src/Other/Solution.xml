@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml version="9.2.22113.172" SolutionPackageVersion="9.2" languagecode="1041" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SolutionManifest>
+    <UniqueName>Minobu</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="Minobu" languagecode="1041" />
+    </LocalizedNames>
+    <Descriptions />
+    <Version>1.1.0.0</Version>
+    <Managed>0</Managed>
+    <Publisher>
+      <UniqueName>YA</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="YA" languagecode="1041" />
+      </LocalizedNames>
+      <Descriptions>
+        <Description description="YA" languagecode="1041" />
+      </Descriptions>
+      <EMailAddress xsi:nil="true"></EMailAddress>
+      <SupportingWebsiteUrl xsi:nil="true"></SupportingWebsiteUrl>
+      <CustomizationPrefix>ya</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>10000</CustomizationOptionValuePrefix>
+      <Addresses>
+        <Address>
+          <AddressNumber>1</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+        <Address>
+          <AddressNumber>2</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+      </Addresses>
+    </Publisher>
+    <RootComponents>
+      <RootComponent type="1" schemaName="systemuser" behavior="1" />
+      <RootComponent type="1" schemaName="ya_applicationapproval" behavior="0" />
+      <RootComponent type="1" schemaName="ya_applicationitem" behavior="0" />
+      <RootComponent type="1" schemaName="ya_applicationrequest" behavior="0" />
+      <RootComponent type="1" schemaName="ya_applicationrequestbpf" behavior="0" />
+      <RootComponent type="1" schemaName="ya_applicationrequestitem" behavior="0" />
+      <RootComponent type="1" schemaName="ya_applicationtype" behavior="0" />
+      <RootComponent type="1" schemaName="ya_itemtype" behavior="0" />
+      <RootComponent type="29" id="{1b11ff36-9985-ed11-81ad-002248627aef}" behavior="0" />
+      <RootComponent type="29" id="{211d4864-9485-ed11-81ad-002248627aef}" behavior="0" />
+      <RootComponent type="29" id="{5f1a7a6a-aa81-ed11-81ad-002248627aef}" behavior="0" />
+      <RootComponent type="29" id="{66d0ea54-9385-ed11-81ad-002248627aef}" behavior="0" />
+      <RootComponent type="29" id="{685f027b-2683-ed11-81ad-002248627aef}" behavior="0" />
+      <RootComponent type="29" id="{8d399a3c-7482-ed11-81ad-002248627aef}" behavior="0" />
+      <RootComponent type="62" schemaName="ya_cf14b9008719c264" behavior="0" />
+      <RootComponent type="80" schemaName="ya_fb8a21a2ca369ec5" behavior="0" />
+      <RootComponent type="9" schemaName="ya_approvalstatus" behavior="0" />
+      <RootComponent type="380" schemaName="ya_minobu_adminmail" behavior="0" />
+    </RootComponents>
+    <MissingDependencies>
+      <MissingDependency>
+        <Required type="61" schemaName="msdyn_/Images/AppModule_Default_Icon.png" displayName="msdyn_/Images/AppModule_Default_Icon.png" solution="AppModuleWebResources (2.5)" />
+        <Dependent type="80" schemaName="ya_fb8a21a2ca369ec5" displayName="申請管理" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="MscrmControls.Grid.GridControl" displayName="MscrmControls.Grid.GridControl" solution="BaseCustomControlsCore (9.0.2211.3014)" />
+        <Dependent type="60" displayName="情報" parentDisplayName="申請書" id="{b51e38ad-2637-4977-9089-b3461b397b79}" />
+      </MissingDependency>
+    </MissingDependencies>
+  </SolutionManifest>
+</ImportExportXml>
